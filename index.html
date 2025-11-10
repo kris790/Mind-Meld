@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SkillFlash</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.29.0",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.553.0",
+    "firebase/": "https://aistudiocdn.com/firebase@^12.5.0/"
+  }
+}
+</script>
+<style>
+  :root {
+    --background: 249 250 251; /* gray-50 */
+    --foreground: 17 24 39; /* gray-900 */
+    --card: 255 255 255; /* white */
+    --card-foreground: 17 24 39; /* gray-900 */
+    --primary: 17 24 39; /* gray-900 */
+    --primary-foreground: 255 255 255; /* white */
+    --secondary: 243 244 246; /* gray-100 */
+    --secondary-foreground: 17 24 39; /* gray-900 */
+    --muted: 243 244 246; /* gray-100 */
+    --muted-foreground: 107 114 128; /* gray-500 */
+    --accent: 99 102 241; /* indigo-500 */
+    --accent-foreground: 255 255 255; /* white */
+    --destructive: 239 68 68; /* red-500 */
+    --border: 229 231 235; /* gray-200 */
+    --input: 229 231 235; /* gray-200 */
+    --ring: 17 24 39; /* gray-900 */
+  }
+
+  .dark {
+    --background: 0 0 0; /* black */
+    --foreground: 229 231 235; /* gray-200 */
+    --card: 24 24 27; /* zinc-900 */
+    --card-foreground: 229 231 235; /* gray-200 */
+    --primary: 249 250 251; /* gray-50 */
+    --primary-foreground: 24 24 27; /* zinc-900 */
+    --secondary: 39 39 42; /* zinc-800 */
+    --secondary-foreground: 249 250 251; /* gray-50 */
+    --muted: 39 39 42; /* zinc-800 */
+    --muted-foreground: 161 161 170; /* zinc-400 */
+    --accent: 129 140 248; /* indigo-400 */
+    --accent-foreground: 17 24 39; /* gray-900 */
+    --destructive: 185 28 28; /* red-700 */
+    --border: 63 63 70; /* zinc-700 */
+    --input: 63 63 70; /* zinc-700 */
+    --ring: 209 213 219; /* gray-300 */
+  }
+</style>
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
